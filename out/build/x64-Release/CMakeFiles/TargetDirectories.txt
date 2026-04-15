@@ -1,0 +1,5 @@
+C:/Users/hi/Desktop/lxfy/out/build/x64-Release/CMakeFiles/edit_cache.dir
+C:/Users/hi/Desktop/lxfy/out/build/x64-Release/CMakeFiles/rebuild_cache.dir
+C:/Users/hi/Desktop/lxfy/out/build/x64-Release/lxfy/CMakeFiles/lxfy.dir
+C:/Users/hi/Desktop/lxfy/out/build/x64-Release/lxfy/CMakeFiles/edit_cache.dir
+C:/Users/hi/Desktop/lxfy/out/build/x64-Release/lxfy/CMakeFiles/rebuild_cache.dir
